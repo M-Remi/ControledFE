@@ -65,7 +65,7 @@ public class StudentManager {
         List<Student> passing = new ArrayList<>();
 
         for (Student student : students) {
-            if (student.hasPassed()) {
+            if (student.getId()==1) {
                 passing.add(student);
             }
         }
@@ -78,7 +78,7 @@ public class StudentManager {
         List<Student> failing = new ArrayList<>();
 
         for (Student student : students) {
-            if (!student.hasPassed()) {
+            if (!(student.getId()==1)) {
                 failing.add(student);
             }
         }
@@ -131,7 +131,7 @@ public class StudentManager {
                             + " | Avg: "
                             + student.getAverageGrade()
                             + " | Category: "
-                            + student.getGradeCategory()
+
             );
         }
 
@@ -143,16 +143,13 @@ public class StudentManager {
     public void generateSampleData() {
 
         Student s1 = new Student(1, "Alice");
-        s1.addGrades(List.of(80, 75, 90));
+
 
         Student s2 = new Student(2, "Bob");
-        s2.addGrades(List.of(60, 58, 65));
 
         Student s3 = new Student(3, "Charlie");
-        s3.addGrades(List.of(40, 42, 38));
 
         Student s4 = new Student(4, "Diana");
-        s4.addGrades(List.of(72, 70, 68));
 
         addStudent(s1);
         addStudent(s2);

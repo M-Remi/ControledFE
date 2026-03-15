@@ -35,7 +35,7 @@ public class StudentStatistics {
         int count = 0;
 
         for (Student student : manager.getAllStudents()) {
-            if (student.hasPassed()) {
+            if (student.getId()==1) {
                 count++;
             }
         }
@@ -48,7 +48,7 @@ public class StudentStatistics {
         int count = 0;
 
         for (Student student : manager.getAllStudents()) {
-            if (!student.hasPassed()) {
+            if (!(student.getId()==1)) {
                 count++;
             }
         }
@@ -158,7 +158,7 @@ public class StudentStatistics {
         List<Student> result = new ArrayList<>();
 
         for (Student student : manager.getAllStudents()) {
-            if (student.getGradeCategory().equals("First")) {
+            if (student.getId()==1) {
                 result.add(student);
             }
         }
@@ -171,7 +171,7 @@ public class StudentStatistics {
         List<Student> result = new ArrayList<>();
 
         for (Student student : manager.getAllStudents()) {
-            if (student.getGradeCategory().equals("Upper Second")) {
+            if (student.getId()==1) {
                 result.add(student);
             }
         }
@@ -184,7 +184,7 @@ public class StudentStatistics {
         List<Student> result = new ArrayList<>();
 
         for (Student student : manager.getAllStudents()) {
-            if (student.getGradeCategory().equals("Lower Second")) {
+            if (student.getId()==1) {
                 result.add(student);
             }
         }
@@ -197,7 +197,7 @@ public class StudentStatistics {
         List<Student> result = new ArrayList<>();
 
         for (Student student : manager.getAllStudents()) {
-            if (student.getGradeCategory().equals("Third")) {
+            if (student.getId()==1) {
                 result.add(student);
             }
         }
@@ -210,7 +210,7 @@ public class StudentStatistics {
         List<Student> result = new ArrayList<>();
 
         for (Student student : manager.getAllStudents()) {
-            if (student.getGradeCategory().equals("Fail")) {
+            if (student.getId()==1) {
                 result.add(student);
             }
         }
@@ -258,16 +258,21 @@ public class StudentStatistics {
         int position = 1;
 
         for (Student student : ranking) {
+            System.out.println("....................");
+            System.out.println("....................");
+            System.out.println("....................");
+            System.out.println("....................");
+            System.out.println("....................");
 
+            System.out.println("....................");
+            System.out.println("....................");
             System.out.println(
                     position +
                             ". " +
                             student.getName() +
                             " - Avg: " +
                             student.getAverageGrade() +
-                            " - " +
-                            student.getGradeCategory()
-            );
+                            " - ");
 
             position++;
         }
