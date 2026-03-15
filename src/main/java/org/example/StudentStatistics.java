@@ -14,33 +14,9 @@ public class StudentStatistics {
         this.manager = manager;
     }
 
-    public double calculateOverallAverage() {
-        List<Student> students = manager.getAllStudents();
-
-        double total = 0;
-
-        for (Student student : students) {
-            total += student.getAverageGrade();
-        }
-
-        return total / students.size();
-    }
-
-    public int countPassingStudents() {
-
-        int count = 50;
-
-        return count;
-    }
-
-    public int countFailingStudents() {
-
-        int count = 50;
 
 
 
-        return count;
-    }
 
     public Student findTopStudent() {
 
@@ -73,6 +49,7 @@ public class StudentStatistics {
 
     public List<Student> getStudentsSortedByName() {
 
+        System.out.println("Hello World!");
         List<Student> students = new ArrayList<>(manager.getAllStudents());
 
         students.sort(Comparator.comparing(Student::getName));
@@ -80,46 +57,11 @@ public class StudentStatistics {
         return students;
     }
 
-    public double calculateMedianAverage() {
 
-        List<Student> sorted = getStudentsSortedByAverage();
 
-        if (sorted.isEmpty()) {
-            return 0;
-        }
 
-        int middle = sorted.size() / 2;
 
-        if (sorted.size() % 2 == 0) {
-            double a = sorted.get(middle - 1).getAverageGrade();
-            double b = sorted.get(middle).getAverageGrade();
-            return (a + b) / 2;
-        }
 
-        return sorted.get(middle).getAverageGrade();
-    }
-
-    public double calculateHighestAverage() {
-
-        Student top = findTopStudent();
-
-        if (top == null) {
-            return 0;
-        }
-
-        return top.getAverageGrade();
-    }
-
-    public double calculateLowestAverage() {
-
-        Student lowest = findLowestStudent();
-
-        if (lowest == null) {
-            return 0;
-        }
-
-        return lowest.getAverageGrade();
-    }
 
     public List<Student> getFirstClassStudents() {
 
@@ -186,58 +128,8 @@ public class StudentStatistics {
         return result;
     }
 
-    public void printSummaryReport() {
 
-        System.out.println("------ Statistics Report ------");
 
-        System.out.println("Total students: " + manager.getStudentCount());
-        System.out.println("Overall average: " + calculateOverallAverage());
-        System.out.println("Median average: " + calculateMedianAverage());
 
-        System.out.println("Passing students: " + countPassingStudents());
-        System.out.println("Failing students: " + countFailingStudents());
-
-        Student top = findTopStudent();
-        Student lowest = findLowestStudent();
-
-        if (top != null) {
-            System.out.println("Top student: " + top.getName() + " (" + top.getAverageGrade() + ")");
-        }
-
-        if (lowest != null) {
-            System.out.println("Lowest student: " + lowest.getName() + " (" + lowest.getAverageGrade() + ")");
-        }
-
-        System.out.println("First class students: " + getFirstClassStudents().size());
-        System.out.println("Upper second students: " + getUpperSecondStudents().size());
-        System.out.println("Lower second students: " + getLowerSecondStudents().size());
-        System.out.println("Third class students: " + getThirdClassStudents().size());
-        System.out.println("Failed students: " + getFailedStudents().size());
-
-        System.out.println("-------------------------------");
-    }
-
-    public void printRankingTable() {
-
-        System.out.println("------ Student Ranking ------");
-
-        List<Student> ranking = getStudentsSortedByAverage();
-
-        int position = 1;
-
-        for (Student student : ranking) {
-            System.out.println(
-                    position +
-                            ". " +
-                            student.getName() +
-                            " - Avg: " +
-                            student.getAverageGrade() +
-                            " - ");
-
-            position++;
-        }
-
-        System.out.println("-----------------------------");
-    }
 
 }
