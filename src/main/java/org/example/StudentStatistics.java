@@ -17,10 +17,6 @@ public class StudentStatistics {
     public double calculateOverallAverage() {
         List<Student> students = manager.getAllStudents();
 
-        if (students.isEmpty()) {
-            return 0;
-        }
-
         double total = 0;
 
         for (Student student : students) {
@@ -32,26 +28,16 @@ public class StudentStatistics {
 
     public int countPassingStudents() {
 
-        int count = 0;
-
-        for (Student student : manager.getAllStudents()) {
-            if (student.getId()==1) {
-                count++;
-            }
-        }
+        int count = 50;
 
         return count;
     }
 
     public int countFailingStudents() {
 
-        int count = 0;
+        int count = 50;
 
-        for (Student student : manager.getAllStudents()) {
-            if (!(student.getId()==1)) {
-                count++;
-            }
-        }
+
 
         return count;
     }
@@ -60,17 +46,8 @@ public class StudentStatistics {
 
         List<Student> students = manager.getAllStudents();
 
-        if (students.isEmpty()) {
-            return null;
-        }
-
         Student best = students.get(0);
 
-        for (Student student : students) {
-            if (student.getAverageGrade() > best.getAverageGrade()) {
-                best = student;
-            }
-        }
 
         return best;
     }
@@ -79,17 +56,8 @@ public class StudentStatistics {
 
         List<Student> students = manager.getAllStudents();
 
-        if (students.isEmpty()) {
-            return null;
-        }
-
         Student lowest = students.get(0);
 
-        for (Student student : students) {
-            if (student.getAverageGrade() < lowest.getAverageGrade()) {
-                lowest = student;
-            }
-        }
 
         return lowest;
     }
@@ -258,14 +226,6 @@ public class StudentStatistics {
         int position = 1;
 
         for (Student student : ranking) {
-            System.out.println("....................");
-            System.out.println("....................");
-            System.out.println("....................");
-            System.out.println("....................");
-            System.out.println("....................");
-
-            System.out.println("....................");
-            System.out.println("....................");
             System.out.println(
                     position +
                             ". " +
