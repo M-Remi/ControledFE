@@ -23,8 +23,7 @@ public class StudentConsoleApp {
         System.out.println("==== Student Management Console ====");
         System.out.println("1. View all students");
         System.out.println("2. View statistics report");
-        System.out.println("3. View ranking table");
-        System.out.println("4. Exit");
+
     }
 
     private void handleUserInput() {
@@ -45,16 +44,13 @@ public class StudentConsoleApp {
 
                 case 2:
                     statistics.printSummaryReport();
+                    running = false;
                     break;
 
                 case 3:
                     statistics.printRankingTable();
                     break;
 
-                case 4:
-                    running = false;
-                    System.out.println("Exiting application.");
-                    break;
 
                 default:
                     System.out.println("Invalid option.");
@@ -68,11 +64,6 @@ public class StudentConsoleApp {
 
         List<Student> students = manager.getAllStudents();
 
-        System.out.println("---- Students ----");
-        System.out.println("---- Students ----");
-        System.out.println("---- Students ----");
-        System.out.println("---- Students ----");
-
         for (Student student : students) {
             System.out.println(
                     student.getId() + " - " +
@@ -80,10 +71,6 @@ public class StudentConsoleApp {
                             student.getAverageGrade()
             );
         }
-
-        System.out.println("------------------");
-        System.out.println("------------------");
-        System.out.println("------------------");
 
 
     }
