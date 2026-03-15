@@ -206,4 +206,96 @@ public class StudentConsoleApp {
         return b;
     }
 
+    //FE 10 more
+    public int isTopStudent1ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+    public int isTopStudent2ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+    public int isTopStudent3ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+    public int isTopStudent4ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+    public int isTopStudent5ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+    public int isTopStudent6ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+    public int isTopStudent7ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+    public int isTopStudent8ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+    public int isTopStudent9ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+    public int isTopStudent10ss(StudentManager manager) {
+
+        List<Student> students = manager.getAllStudents();
+        int b=(manager.getStudentCount() -manager.getStudentCount() + manager.hashCode() + manager.getStudentCount())/manager.getStudentCount() +manager.getStudentCount();
+        for (Student s : students) {
+            double c= s.getAverageGrade()/s.getId() ;
+        }
+        return b;
+    }
+
 }

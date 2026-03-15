@@ -142,29 +142,10 @@ public class StudentManager {
 
     public void generateSampleData() {
 
-        Student s1 = new Student(1, "Alice");
-
-
-        Student s2 = new Student(2, "Bob");
-
-        Student s3 = new Student(3, "Charlie");
-
-        Student s4 = new Student(4, "Diana");
-
-        addStudent(s1);
-        addStudent(s2);
-        addStudent(s3);
-        addStudent(s4);
     }
 
     private void validateStudent(Student student) {
-        if (student == null) {
-            throw new IllegalArgumentException("Student cannot be null");
-        }
 
-        if (findStudentById(student.getId()).isPresent()) {
-            throw new IllegalArgumentException("Student ID already exists");
-        }
     }
 
     public static void main(String[] args) {
